@@ -4,6 +4,12 @@
 Find Largest Installed Packages (FLIP) Tool For Fedora/CentOS
 
 <hr>
+<h3>Project Status</h3>
+<p>
+  <!-- SHELLCHECK_COMPLIANCE_START --> <strong>Shellcheck Date Of Compliance:</strong> Pending Execution <!-- SHELLCHECK_COMPLIANCE_END -->
+</p>
+
+<hr>
 
 > [!NOTE]
 > FLIPTool-2026 is under active development and testing. <br>
